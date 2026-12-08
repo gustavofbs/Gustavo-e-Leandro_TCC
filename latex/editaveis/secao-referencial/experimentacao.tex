@@ -6,7 +6,7 @@ Na Engenharia de Software, existem atividades que dependem de fatores humanos, e
 
 De acordo com \citeonline{Wohlin2012}, os métodos experimentais buscam transformar práticas observadas no desenvolvimento de software em conhecimento sistematizado, que possa ser replicado e analisado de forma rigorosa. Dessa forma, as análises quantitativas e qualitativas aplicadas permitem avaliar o efeito de novas técnicas e analisar resultados nos âmbitos acadêmico e industrial \cite{Basili1994,Wohlin2012}.
 
-Segundo \citeonline{Wohlin2012}, o estudo de caso é um dos métodos empíricos utilizados na área, pois permite um exame detalhado dos fenômenos em seu ambiente natural, preservando o contexto no qual eles ocorrem. Já os levantamentos (surveys) possibilitam coletar percepções e experiências de grupos maiores, permitindo uma análise mais ampla do fenômeno investigado. Essas pesquisas podem ser realizadas por meio da aplicação de questionários ou entrevistas, possibilitando a obtenção de dados quantitativos e qualitativos \cite{Wohlin2012}.
+Segundo \citeonline{Wohlin2012}, o estudo de caso é um dos métodos empíricos utilizados na área, pois permite um exame detalhado dos fenômenos em seu ambiente natural, preservando o contexto no qual eles ocorrem. Já os levantamentos (\textit{surveys}) possibilitam coletar percepções e experiências de grupos maiores, permitindo uma análise mais ampla do fenômeno investigado. Essas pesquisas podem ser realizadas por meio da aplicação de questionários ou entrevistas, possibilitando a obtenção de dados quantitativos e qualitativos \cite{Wohlin2012}.
 
 Em experimentos controlados, o pesquisador manipula variáveis específicas e observa seus efeitos de maneira sistemática, em condições planejadas e replicáveis. Eles são úteis principalmente quando o objetivo é comparar técnicas diferentes e identificar relações causais com maior precisão, o que os torna ferramentas importantes para a validação de hipóteses e a avaliação de propostas técnicas \cite{Wohlin2012}.
 
@@ -36,11 +36,11 @@ Na etapa inicial, são definidas as bases da pesquisa, através do levantamento 
 É a etapa que permite que os pesquisadores entendam como os profissionais realmente trabalham em seu ambiente real, o que é enfatizado por \citeonline{lethbridge2005studying}, que destacam que é possível, por estudos de campo, revelar práticas, dificuldades e padrões que fundamentam teorias e melhorias de processo. Os autores propõem uma taxonomia organizada em três graus de contato, cada um refletindo o nível de interação entre pesquisador e participantes.
 
 \begin{itemize}
-    \item \textbf{Primeiro Grau:} Envolve técnicas que permitem aos pesquisadores compreender as motivações, estratégias e julgamentos dos profissionais. Nesta categoria tem interação direta entre pesquisadores e engenheiros de software. 
+    \item \textbf{Primeiro Grau:} Envolve técnicas que permitem aos pesquisadores compreender as motivações, estratégias e julgamentos dos profissionais. Nesta categoria há interação direta entre pesquisadores e engenheiros de software. 
     
     \item \textbf{Segundo Grau:} São utilizadas técnicas como instrumentação de sistemas e gravações realizadas pelos próprios engenheiros com o objetivo de se ter um registro de atividades reais com pouca interferência externa. É caracterizado por não ter interação direta entre pesquisador e participantes.
     
-    \item \textbf{Terceiro Grau:} É baseado exclusivamente em análises de artefatos produzidos durante o trabalho, que podem ser logs, bases de registros de trabalho, documentação e código-fonte. 
+    \item \textbf{Terceiro Grau:} É baseado exclusivamente em análises de artefatos produzidos durante o trabalho, que podem ser \textit{logs}, bases de registros de trabalho, documentação e código-fonte. 
 \end{itemize}
 
 \subsubsection{Análise dos Dados Coletados}
@@ -51,7 +51,7 @@ Essa etapa necessita da adoção de cuidados e procedimentos rigorosos, como o u
 
 O estudo de caso permite que o pesquisador utilize estratégias analíticas, como a construção iterativa de explicações, que consiste em refinar as interpretações conforme novos dados e evidências surgem, além de considerar hipóteses alternativas para aquilo que está sendo analisado. Essa estratégia é especialmente relevante em estudos de caso explanatórios \cite{yin_case_study_2001}. De acordo com \citeonline{Wohlin2012}, técnicas qualitativas, como a codificação sistemática dos dados, a triangulação, o uso de múltiplos pesquisadores e a comparação constante de evidências podem ser utilizadas para apoiar a análise e a validação das interpretações.
 
-Em casos em que o estudo de caso inclui dados numéricos, podem ser aplicadas técnicas quantitativas mencionadas por \citeonline{Wohlin2012} para explorar padrões, tendências e relações entre variáveis. Segundo \citeonline{yin_case_study_2001}, é possível incorporar à análise métodos como a análise de séries temporais, que é útil quando se tem dados  quantitativos ou sequenciais que permitam identificar padrões, variações ou tendências ao longo do tempo.
+Em casos em que o estudo de caso inclui dados numéricos, podem ser aplicadas técnicas quantitativas mencionadas por \citeonline{Wohlin2012} para explorar padrões, tendências e relações entre variáveis. Segundo \citeonline{yin_case_study_2001}, é possível incorporar à análise métodos como a análise de séries temporais, que é útil quando se tem dados quantitativos ou sequenciais que permitam identificar padrões, variações ou tendências ao longo do tempo.
 
 \subsubsection{Relato dos Resultados}
 
@@ -77,7 +77,7 @@ De acordo com \citeonline{Wohlin2012}, os experimentos em Engenharia de Software
 \subsubsection{Definições do Experimento}
 
 \begin{itemize}
-    \item \textbf{Variáveis:} São características que podem ter diferentes valores ou categorias no experimento. Elas podem ser independentes, controladas pelo pesquisador ou dependentes cujos resultados apenas são observados.
+    \item \textbf{Variáveis:} São características que podem ter diferentes valores ou categorias no experimento. Elas podem ser independentes, controladas pelo pesquisador ou dependentes, cujos resultados apenas são observados.
     \item \textbf{Tratamentos:} São os diferentes valores ou condições atribuídos a um fator (variável independente cujo efeito é estudado), que são comparados no experimento.
     \item \textbf{Objetos:} São os elementos ou materiais sobre os quais os tratamentos são aplicados durante o experimento.
     \item \textbf{Sujeitos:} São as pessoas que participam do experimento e aplicam os tratamentos aos objetos.
@@ -148,11 +148,11 @@ O Manifesto Ágil surgiu em 2001, quando 17 pessoas se reuniram em Utah para bus
 
 \subsection{Raízes no Desenvolvimento Orientado por Testes (TDD)}
 
-O BDD é uma abordagem ágil que surgiu como uma resposta aos problemas e desafios observados na prática do Desenvolvimento Orientado por Testes (TDD) \cite{Solis2011}. O TDD, apesar de ser uma técnica eficaz \cite{smart2014bdd}, apresentava alguns conflitos: ``os programadores não queriam escrever testes; os testadores não queriam que os programadores escrevessem testes; e os stakeholders de negócio não viam valor em nada que não fosse código de produção'' \cite[p.~xviii, tradução nossa]{North2015foreword}.
+O BDD é uma abordagem ágil que surgiu como uma resposta aos problemas e desafios observados na prática do Desenvolvimento Orientado por Testes (TDD) \cite{Solis2011}. O TDD, apesar de ser uma técnica eficaz \cite{smart2014bdd}, apresentava alguns conflitos: ``os programadores não queriam escrever testes; os testadores não queriam que os programadores escrevessem testes; e os \textit{stakeholders} de negócio não viam valor em nada que não fosse código de produção'' \cite[p.~xviii, tradução nossa]{North2015foreword}.
 
-Conforme \citeonline{smart2014bdd}, o BDD foi concebido por Dan North no início e meados dos anos 2000. Segundo o autor, em vez de focar em testes e validação de métodos, North reorientou a prática para o comportamento esperado do software. Essa mudança de foco respondia à demanda dos desenvolvedores que se sentiam confusos ao usar o TDD \cite{Solis2011}.
+Conforme \citeonline{smart2014bdd}, o BDD foi concebido por Dan North entre o início e meados dos anos 2000. Segundo o autor, em vez de focar em testes e validação de métodos, North reorientou a prática para o comportamento esperado do software. Essa mudança de foco respondia à demanda dos desenvolvedores que se sentiam confusos ao usar o TDD \cite{Solis2011}.
 
-O BDD geralmente é considerado uma evolução do TDD e do Desenvolvimento Orientado por Testes de Aceitação (ATDD) \cite{Solis2011}. Segundo \citeonline[p.~383, tradução nossa]{Solis2011}, ``o ATDD é um tipo de TDD no qual o processo de desenvolvimento é guiado por testes de aceitação que representam os requisitos dos stakeholders''. O BDD, por sua vez, baseia-se no ATDD, mas oferece uma linguagem específica fazendo com que seus testes sejam mais claros e compreensíveis \cite{Solis2011}.
+O BDD geralmente é considerado uma evolução do TDD e do Desenvolvimento Orientado por Testes de Aceitação (ATDD) \cite{Solis2011}. Segundo \citeonline[p.~383, tradução nossa]{Solis2011}, ``o ATDD é um tipo de TDD no qual o processo de desenvolvimento é guiado por testes de aceitação que representam os requisitos dos \textit{stakeholders}''. O BDD, por sua vez, baseia-se no ATDD, mas oferece uma linguagem específica fazendo com que seus testes sejam mais claros e compreensíveis \cite{Solis2011}.
 
 \subsection{A Formalização da Linguagem e o Foco no Comportamento}
 
@@ -181,11 +181,11 @@ Os Grandes Modelos de Linguagem (LLMs) são modelos treinados com grandes quanti
 
 Os cenários escritos em BDD utilizam linguagem natural, mas, por esse motivo, eles podem ser ambíguos, dificultando a interpretação. LLMs como o GPT-4 Turbo conseguem gerar cenários de teste úteis a partir de histórias de usuário (HUs), que também são escritas em linguagem natural, e até revelar casos não considerados inicialmente, demonstrando capacidade de lidar com descrições pouco claras \cite{Ferreira2025}. 
 
-Além disso, LLMs conseguem transformar as descrições textuais dos cenários BDD em código para frameworks de teste como o Cypress, especialmente quando recebem também o código HTML das páginas testadas. Isso acontece porque os cenários BDD escritos em Gherkin carecem de identificadores dos elementos da interface, o que faz com que, mesmo que o código gerado seja sintaticamente correto, ele possa não ser executável \cite{Ferreira2025}.
+Além disso, LLMs conseguem transformar as descrições textuais dos cenários BDD em código para \textit{frameworks} de teste como o Cypress, especialmente quando recebem também o código HTML das páginas testadas. Isso acontece porque os cenários BDD escritos em Gherkin carecem de identificadores dos elementos da interface, o que faz com que, mesmo que o código gerado seja sintaticamente correto, ele possa não ser executável \cite{Ferreira2025}.
 
 \section{Modelos de Qualidade de Software}
 
-A ISO/IEC 25010 é uma referência importante para a avaliação da qualidade de software, e suas características e subcaracterísticas fornecem ferramentas para especificar a qualidade, possibilitando maior consistência na especificação dos requisitos de qualidade. Apesar de sua relevância, ela possui uma limitação importante: define o que é qualidade, mas não descreve como operacionalizar essa qualidade na prática. Segundo \citeonline[p.~2, tradução nossa]{Wagner2016}, modelos como a ISO/IEC 25010 “não especificam como os atributos de qualidade devem ser medidos e como os resultados das medições podem ser agregados para obter uma avaliação geral da qualidade de um sistema”. Os autores também destacam que “modelos do primeiro tipo, por exemplo a ISO 25010, descrevem e estruturam conceitos gerais que constituem um software de alta qualidade. A maioria deles, contudo, não se presta a ser utilizada para a avaliação ou a melhoria efetiva da qualidade” \cite[p.~1, tradução nossa]{Wagner2016}.
+A ISO/IEC 25010 é uma referência importante para a avaliação da qualidade de software, e suas características e subcaracterísticas fornecem ferramentas para especificar a qualidade, possibilitando maior consistência na especificação dos requisitos de qualidade. Apesar de sua relevância, ela possui uma limitação importante: define o que é qualidade, mas não descreve como operacionalizar essa qualidade na prática. Segundo \citeonline[p.~2, tradução nossa]{Wagner2016}, modelos como a ISO/IEC 25010 ``não especificam como os atributos de qualidade devem ser medidos e como os resultados das medições podem ser agregados para obter uma avaliação geral da qualidade de um sistema''. Os autores também destacam que ``modelos do primeiro tipo, por exemplo a ISO 25010, descrevem e estruturam conceitos gerais que constituem um software de alta qualidade. A maioria deles, contudo, não se presta a ser utilizada para a avaliação ou a melhoria efetiva da qualidade'' \cite[p.~1, tradução nossa]{Wagner2016}.
 
 A norma não apresenta metodologias como o BDD. Entretanto, dentro da ISO/IEC 25010, a característica manutenibilidade e sua subcaracterística testabilidade oferecem o fundamento conceitual necessário para contextualizar o papel do BDD nesta pesquisa. A testabilidade é definida como o ``grau de eficácia e eficiência com que critérios de teste podem ser estabelecidos para um sistema, produto ou componente, e com que testes podem ser realizados para determinar se esses critérios foram atendidos'' \cite[p.~15, tradução nossa]{ISO25010}.
 
