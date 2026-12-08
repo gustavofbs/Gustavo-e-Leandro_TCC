@@ -104,7 +104,7 @@ Variabilidade pura do modelo & Variabilidade pura do modelo & 1 & 3,7\% \\
 \legend{Fonte: Autores (2026).}
 \end{figure}
 
-A maior parte das falhas, 63,0\% (17 de 27), está diretamente relacionada a como o elemento de interface foi referenciado no BDD. Os seletores dinâmicos instáveis, como o \texttt{\#tabs-:r17:--tab-5} da US25-CA00, são gerados pelo \textit{framework} a cada renderização e deixam de corresponder ao elemento real. Os seletores genéricos casam com vários elementos, como na US41-CA00, em que o ID usado para o menu Processos aparecia sete vezes na tela. Já os elementos repetidos ficaram sem o índice [N] que os diferenciariam. Em todos esses casos, a origem do erro está na própria referência ao elemento escrita no BDD.
+A maior parte das falhas, 63,0\% (17 de 27), está diretamente relacionada a como o elemento de interface foi referenciado no BDD. Os seletores dinâmicos instáveis, como o \texttt{\#tabs-:r17:-{}-tab-5} da US25-CA00, são gerados pelo \textit{framework} a cada renderização e deixam de corresponder ao elemento real. Os seletores genéricos casam com vários elementos, como na US41-CA00, em que o ID usado para o menu Processos aparecia sete vezes na tela. Já os elementos repetidos ficaram sem o índice [N] que os diferenciariam. Em todos esses casos, a origem do erro está na própria referência ao elemento escrita no BDD.
 
 O interessante é que o CAPJu não foi desenvolvido pensando em testes automatizados em nível de sistema, considerando que percebemos a falta de IDs estáveis em elementos importantes da interface. Isso foi contornado com seletores CSS, que funcionam como um endereço para um ponto específico da página quando não há ID disponível. Os resultados podem, por isso, ser mais pronunciados do que em aplicações preparadas para automação.
 
@@ -128,7 +128,7 @@ US06-CA00 & 1 & N & \textit{Step implementation missing} (divergência de aspas 
 US06-CA00 & 2 a 5 & N & \textit{Multiple matching step definitions} (duas definições com a mesma assinatura) & Nenhuma no texto dos passos até a 5ª (na 4ª, só o seletor entre parênteses foi reescrito, sem efeito); após a 5ª, aspas duplas removidas do texto do BDD \\
 US06-CA00 & 6 & S & -- & -- \\
 \hline
-US25-CA00 & 1 & N & ID dinâmico \texttt{\#tabs-:r17:--tab-5} não encontrado & Seletor trocado por \texttt{button[role="tab"]} \texttt{[data-index="5"]} \\
+US25-CA00 & 1 & N & ID dinâmico \texttt{\#tabs-:r17:-{}-tab-5} não encontrado & Seletor trocado por \texttt{button[role="tab"]} \texttt{[data-index="5"]} \\
 US25-CA00 & 2 & N & A asserção não considerou as colunas Ações, Servidor, Diretor e Administrador como quatro verificações distintas & Nenhuma \\
 US25-CA00 & 3 & S & -- & -- \\
 \hline
