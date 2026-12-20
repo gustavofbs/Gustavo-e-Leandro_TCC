@@ -88,13 +88,13 @@ Além disso, o uso da linguagem \textit{Gherkin} para descrever HUs, incluindo C
 
 Em um experimento com o modelo GPT-4o, notou-se que ele tentou várias vezes corrigir casos de teste com erros inseridos para obter resultados positivos o que pode mascarar falhas \cite{Pysmennyi2025}.
 
-Por terem comportamento probabilístico, os LLMs podem produzir alucinações, isto é, respostas que parecem corretas, mas estão erradas, o que dificulta a validação do que é gerado e exige que suas saídas nunca sejam usadas sem verificação humana \cite{Freeman2025}.
+Por terem comportamento probabilístico, os LLMs podem produzir alucinações, isto é, respostas que parecem corretas, mas estão erradas, o que dificulta a validação do que é gerado e exige que suas saídas nunca sejam usadas sem verificação \cite{Freeman2025}.
 
-Algumas das restrições práticas à adoção são o custo computacional e a dependência da disponibilidade de APIs \cite{Pysmennyi2025}. Modelos menores como o Llama 3.1 8B podem ser executados localmente, mas têm latência quando executados em CPU, e isso pode comprometer a experiência quando comparada ao desempenho de GPUs dedicadas \cite{Paduraru2025}. Outro problema é fornecer dados suficientes para o modelo sobre o produto e a interface, visto que a falta de contexto pode prejudicar a qualidade dos testes \cite{Ferreira2025}.
+Algumas das restrições práticas à adoção são o custo computacional e a dependência da disponibilidade de APIs \cite{Pysmennyi2025}. Modelos menores como o Llama 3.1 8B podem ser executados localmente, mas apresentam maior latência quando executados em CPU em comparação ao desempenho de GPUs dedicadas \cite{Paduraru2025}. Outro problema é fornecer dados suficientes para o modelo sobre o produto e a interface, visto que a falta de contexto pode prejudicar a qualidade dos testes \cite{Ferreira2025}.
 
 É possível que os testes gerados ainda necessitem de intervenção humana, pois o agente pode não localizar uma etapa já implementada ou não identificar todos os parâmetros adequados, exigindo que o usuário edite ou confirme a etapa sugerida \cite{Paduraru2025}.
 
-O uso de IA generativa pode causar preocupações com a segurança dos dados, e a integração às pipelines de CI/CD pode demandar modificações específicas \cite{Ferreira2025}.
+O uso de IA generativa pode causar preocupações com a segurança dos dados, especialmente quando não fica claro que os modelos são hospedados pela própria empresa, e a integração às pipelines de CI/CD pode demandar modificações específicas \cite{Ferreira2025}.
 
 \subsection{Quais métricas têm sido utilizadas na literatura para avaliar testes automatizados gerados por Inteligência Artificial a partir de especificações BDD?}
 \label{qp:10}
