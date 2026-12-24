@@ -179,6 +179,24 @@ Há ainda a participação dos autores em todas as etapas. Os cenários foram es
 
 Por fim, as métricas têm alcance limitado. A completude estrutural foi de 100\% em todas as tentativas e, por isso, não discriminou entre cenários. Além disso, ela indica apenas se cada método foi implementado, e não se está funcionalmente correto.
 
+\section{Lições Aprendidas}
+
+Além dos resultados relacionados à questão de pesquisa, destacamos que a condução do estudo deixou lições sobre o processo, úteis para replicá-lo ou para aplicar a abordagem em outros projetos.
+
+\begin{itemize}
+\item \textbf{A testabilidade inicia na aplicação.} A ausência de IDs estáveis no CAPJu obrigou a construção manual de seletores CSS, e as falhas ligadas à referência ao elemento de interface somaram 63,0\% do total. Prever identificadores estáveis, como atributos \texttt{data-testid}, desde o desenvolvimento da interface reduz o esforço de escrita dos cenários e a fragilidade dos testes gerados.
+
+\item \textbf{Critérios de aceitação testáveis vêm antes do BDD.} Seis cenários foram bloqueados porque os CAs mencionavam uma ``padronização'' nunca definida. Revisar a testabilidade dos CAs antes de escrever os cenários evita um retrabalho e perda de cobertura.
+
+\item \textbf{Escrita do BDD e prompt de sistema devem ser pensados em conjunto.} As convenções de escrita, como o seletor entre parênteses e o índice [N], só funcionaram porque o prompt ensinava o modelo a interpretá-las, e detalhes de notação, como aspas no texto do passo, chegaram a causar erros repetidos (US06-CA00). Definir convenções e regras ao mesmo tempo, e testá-las cedo, possivelmente reduz o número de tentativas.
+
+\item \textbf{A calibração deve usar dados separados da avaliação.} O prompt foi calibrado nas mesmas HUs usadas na execução final, o que tende a favorecer o resultado. Reservar um subconjunto de HUs apenas para a calibração tornaria a avaliação mais confiável.
+
+\item \textbf{O registro precisa ser planejado tanto quanto a execução.} A versão exata do modelo, as datas, a temperatura e parte das alterações entre tentativas não foram registradas de forma sistemática, o que limitou a análise e a reprodutibilidade. Um formulário estruturado por tentativa, definido antes da execução, evitaria essa perda.
+
+\item \textbf{Reaproveitar uma ferramenta existente viabilizou o estudo.} Substituir o desenvolvimento de uma solução própria pela adaptação de uma ferramenta de código aberto identificada na revisão permitiu concentrar o esforço na investigação empírica, mantendo a questão de pesquisa e o objetivo central.
+\end{itemize}
+
 \section{Trabalhos Futuros}
 \label{sec:trabalhos-futuros}
 
