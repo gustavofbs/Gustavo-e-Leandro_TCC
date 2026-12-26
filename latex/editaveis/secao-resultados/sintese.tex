@@ -6,7 +6,7 @@ Em relação à QE-1: \textbf{em que medida a forma de escrita dos cenários BDD
 
 Dos 37 cenários BDD planejados, 27 puderam ser executados contra o CAPJu, e os outros 10 foram bloqueados por \textit{bugs} reais da aplicação (4) ou por CAs ambíguos (6). Nos 27 cenários executados, a IA gerou código estruturalmente completo em todas as tentativas, mas apenas 12 (44,4\%) executaram sem erros na primeira execução. Em mediana, foram necessárias duas tentativas por cenário, em uma distribuição assimétrica e não normal, com máximo de seis. A Tabela~\ref{tab:sintese} consolida os principais indicadores.
 
-\begin{table}[htb]
+\begin{table}[H]
 \centering
 \caption{Síntese dos principais resultados}
 \label{tab:sintese}
@@ -30,7 +30,7 @@ Cenários sem erro na 1ª execução (Métrica 1.9) & 12 de 27 (44,4\%) & \ref{s
 
 A eficácia avalia se a IA produz código estruturalmente completo a partir do cenário BDD, ou seja, quantos Métodos de Passo e Métodos POM foram gerados (Métricas 1.1 e 1.3), quantos permaneceram sem implementação (Métricas 1.2 e 1.4) e as respectivas frações (Métricas 1.5 a 1.8). A Tabela~\ref{tab:completude} apresenta os resultados.
 
-\begin{table}[htb]
+\begin{table}[H]
 \centering
 \caption{Completude do código gerado (Métricas 1.1 a 1.8)}
 \label{tab:completude}
@@ -76,7 +76,7 @@ Quatro ressalvas de método devem ser consideradas na leitura desse resultado:
 
 Em resposta à QE-1, não se observou influência da forma de escrita dos cenários BDD sobre a eficácia, pois a completude do código gerado foi de 100\% em todas as tentativas e, portanto, não houve variação a explicar. Em contrapartida, a forma de escrita esteve associada à qualidade: 63,0\% das falhas decorreram de como o elemento de interface foi referenciado no BDD, e 13 dos 15 cenários que precisaram de correção foram resolvidos alterando a escrita do cenário. A variabilidade do modelo, observada nos cenários US16-CA00 e US25-CA00, sugere que a escrita do BDD não explica sozinha a qualidade do código gerado. A Tabela~\ref{tab:resposta-qe1} resume a resposta por dimensão.
 
-\begin{table}[htb]
+\begin{table}[H]
 \centering
 \caption{Resposta à QE-1 por dimensão}
 \label{tab:resposta-qe1}
