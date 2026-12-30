@@ -62,10 +62,9 @@ Em \citeonline[p.~3224]{Nettur2025}, o código gerado é integrado ao repositór
 
 Apenas 12 dos 27 cenários (44,4\%) executaram sem erros na primeira execução, e os outros 15 (55,6\%) tiveram ao menos um erro antes de funcionar, somando 27 execuções com erro (N) em 54. Como foi apresentado na Seção~\ref{sec:analise-descritiva}, a maioria dos cenários (25 de 27, ou 92,6\%) teve no máximo dois erros, e o pior caso foi a US06-CA00, com cinco (Figura~\ref{fig:tentativas-por-us}). Esses erros foram analisados na Seção~\ref{sec:analises-complementares} que mostrou suas causas: 63,0\% das falhas estão ligadas à forma como o elemento de interface foi referenciado no BDD, e 13 dos 15 cenários corrigidos foram resolvidos alterando a escrita do cenário.
 
-Quatro ressalvas de método devem ser consideradas na leitura desse resultado:
+Três ressalvas de método devem ser consideradas na leitura desse resultado:
 
 \begin{enumerate}
-    \item A primeira execução da base é a primeira com o \textit{prompt} de sistema definitivo, mas os cenários BDD já haviam sido escritos e ajustados na calibração. O valor de 44,4\% tende, por isso, a ser favorável em relação a uma primeira geração.
     \item O resultado de 100\% de cenários sem erro após as correções decorre do protocolo, no qual cada cenário foi ajustado até funcionar. Esse indicador apenas confirma o protocolo, pois toda execução bem-sucedida é, por definição, livre de erros. Por isso, ele não foi usado como medida de qualidade.
     \item A proporção de 50\% de execuções sem erro (27 de 54) equivale ao inverso da média de execuções por cenário (1 ÷ 2,0) e depende da política de correção adotada. Ela também serve apenas como contexto.
     \item Cada cenário teve uma única geração inicial, de modo que o resultado da primeira execução pode refletir também a variabilidade do modelo, e não apenas a escrita do BDD, como exemplificam a US16-CA00 e a US25-CA00 (Seções~\ref{subsec:correcoes} e~\ref{subsec:imprevisibilidade}).
