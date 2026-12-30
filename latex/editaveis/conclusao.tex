@@ -129,7 +129,7 @@ A validade interna refere-se à confiança de que os resultados observados decor
 
 \textbf{O que foi feito:} o modelo, o \textit{prompt} de sistema (mantido fixo após as etapas de calibração) e a aplicação foram os mesmos na execução final, de modo que as mudanças entre tentativas se limitam ao BDD ou ao acaso. O código gerado nunca foi editado manualmente. Fixar modelo e \textit{prompt} foi uma escolha deliberada para isolar a variável ``cenário BDD'', o que favorece a validade interna, mas tem custo na validade externa. Os 10 cenários excluídos foram registrados com o motivo do bloqueio.
 
-\textbf{Não mitigado:} variabilidade do modelo (Ameaças 1 e 2) e contaminação de treino (Ameaça 5). Não é possível separar o efeito da escrita do BDD do efeito do acaso nem do efeito das regras do \textit{prompt}. Por isso, os resultados são interpretados como associação com mecanismo plausível, e não como efeito causal.
+\textbf{Não mitigado:} variabilidade do modelo (Ameaças 1 e 2) e contaminação de treino (Ameaça 4). Não é possível separar o efeito da escrita do BDD do efeito do acaso nem do efeito das regras do \textit{prompt}. Por isso, os resultados são interpretados como associação com mecanismo plausível, e não como efeito causal.
 
 \subsection{Ameaças à Validade Externa}
 
